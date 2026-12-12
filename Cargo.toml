@@ -1,0 +1,11 @@
+[package]
+name = "unicodekruti"
+version = "0.1.0"
+edition = "2021"
+description = "Convert Hindi text between Unicode and KrutiDev 010. Free online converter at unicodekruti.com"
+homepage = "https://unicodekruti.com/"
+repository = "https://github.com/doc-jawwad/unicodekruti-rust"
+license = "MIT"
+keywords = ["krutidev", "unicode", "hindi", "devanagari"]
+categories = ["text-processing"]
+readme = "README.md"
